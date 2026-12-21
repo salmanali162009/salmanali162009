@@ -166,7 +166,7 @@ def render_overview_svg(user: dict, repos: list[dict], contrib: dict, updated_st
     )
     created_dt = dt.datetime.fromisoformat(user["created_at"].replace("Z", "+00:00"))
     member_since = created_dt.strftime("%b %d, %Y")
-    location = re.sub(r"\s+,", ",", (user.get("location") or "Full Stack Developer").strip())
+    location = re.sub(r"\s*,\s*", ", ", (user.get("location") or "Full Stack Developer").strip())
 
     cards = [
         {
@@ -207,13 +207,14 @@ def render_overview_svg(user: dict, repos: list[dict], contrib: dict, updated_st
     start_x = 30
     for idx, card in enumerate(cards):
         x = start_x + idx * (card_w + gap)
+        val_size = 18 if len(card["value"]) >= 13 else 24
         card_svgs.append(
             f"""
     <g transform="translate({x}, 58)">
       <rect x="0" y="0" width="{card_w}" height="114" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
       <rect x="0" y="0" width="{card_w}" height="3" rx="1.5" fill="{card['accent']}"/>
       <text x="16" y="28" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8B949E">{esc(card['label'])}</text>
-      <text x="16" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="800" fill="#F0F6FC">{esc(card['value'])}</text>
+      <text x="16" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="{val_size}" font-weight="800" fill="#F0F6FC">{esc(card['value'])}</text>
       <text x="16" y="94" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="{card['accent']}">{esc(card['sub'])}</text>
     </g>"""
         )

@@ -1,0 +1,45 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    # Run daily at 00:30 UTC
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-snake-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  generate-snake:
+    name: Build Dark & Light Contribution Snakes
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            assets/snake/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#58A6FF&color_dots=#161B22,#0E4429,#006D32,#26A641,#39D353
+            assets/snake/github-contribution-grid-snake.svg?palette=github-light&color_snake=#58A6FF&color_dots=#EBEDF0,#9BE9A8,#40C463,#30A14E,#216E39
+
+      - name: Commit updated snake SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake/github-contribution-grid-snake-dark.svg assets/snake/github-contribution-grid-snake.svg
+          if git diff --cached --quiet; then
+            echo "No changes to contribution snake SVGs."
+          else
+            git commit -m "chore(analytics): update contribution snake SVGs [skip ci]"
+            git push
+          fi
