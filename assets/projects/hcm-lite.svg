@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1350" height="640" viewBox="0 0 1350 640" role="img" aria-label="HCM Lite AI-Assisted Human Capital Management System Preview">
+  <defs>
+    <linearGradient id="hcmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#141830"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="hcmGlow" cx="78%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#4338CA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4338CA" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1350" height="640" rx="16" fill="url(#hcmBg)"/>
+  <rect width="1350" height="640" rx="16" fill="url(#hcmGlow)"/>
+
+  <!-- Browser bar -->
+  <rect x="0" y="0" width="1350" height="52" rx="16" fill="#161B22"/>
+  <rect x="0" y="26" width="1350" height="26" fill="#161B22"/>
+  <line x1="0" y1="52" x2="1350" y2="52" stroke="#30363D" stroke-width="1.5"/>
+  <circle cx="34" cy="26" r="7" fill="#FF5F56"/>
+  <circle cx="58" cy="26" r="7" fill="#FFBD2E"/>
+  <circle cx="82" cy="26" r="7" fill="#27C93F"/>
+  <rect x="440" y="13" width="470" height="26" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <text x="675" y="30" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" fill="#8B949E">https://hackathon-hcm.vercel.app</text>
+
+  <!-- Title & Badge -->
+  <g transform="translate(64, 92)">
+    <rect x="0" y="0" width="248" height="32" rx="16" fill="#4338CA" fill-opacity="0.25" stroke="#818CF8" stroke-opacity="0.6"/>
+    <text x="124" y="21" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#A5B4FC">SMIT HACKATHON · OCT 2026</text>
+
+    <rect x="970" y="0" width="252" height="32" rx="16" fill="#16A34A" fill-opacity="0.2" stroke="#3FB950" stroke-opacity="0.55"/>
+    <text x="1096" y="21" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="700" fill="#3FB950">RBAC: ADMIN · HR · EMPLOYEE</text>
+
+    <text x="0" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" fill="#F0F6FC">HCM Lite</text>
+    <text x="242" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="34" font-weight="600" fill="#818CF8">— AI-Assisted HR Platform</text>
+    <text x="0" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" fill="#8B949E">Centralized employee directory, attendance, leave approvals, payroll PDFs &amp; AI HR assistant.</text>
+  </g>
+
+  <!-- Module Grid (2x3) -->
+  <g transform="translate(64, 268)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="388" height="116" rx="12" fill="#161B22" stroke="#30363D"/>
+    <rect x="18" y="20" width="10" height="76" rx="5" fill="#818CF8"/>
+    <text x="44" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Employee &amp; Org Setup</text>
+    <text x="44" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#8B949E">Departments, designations, CSV import/export</text>
+    <text x="44" y="96" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#A5B4FC">models: Company · Department · Employee</text>
+
+    <rect x="416" y="0" width="388" height="116" rx="12" fill="#161B22" stroke="#30363D"/>
+    <rect x="434" y="20" width="10" height="76" rx="5" fill="#3FB950"/>
+    <text x="460" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Attendance &amp; Leave Flow</text>
+    <text x="460" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#8B949E">Check-in/out, late logs, corrections &amp; quotas</text>
+    <text x="460" y="96" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#3FB950">models: Attendance · LeaveRequest · Holiday</text>
+
+    <rect x="832" y="0" width="390" height="116" rx="12" fill="#161B22" stroke="#30363D"/>
+    <rect x="850" y="20" width="10" height="76" rx="5" fill="#58A6FF"/>
+    <text x="876" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Payroll &amp; PDFKit Payslips</text>
+    <text x="876" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#8B949E">Salary structures, tax &amp; leave deductions</text>
+    <text x="876" y="96" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#58A6FF">models: PayrollRun · Payslip · SalaryStructure</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="136" width="598" height="116" rx="12" fill="#161B22" stroke="#4338CA" stroke-opacity="0.7"/>
+    <rect x="18" y="156" width="10" height="76" rx="5" fill="#BC8CFF"/>
+    <text x="44" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Role-Scoped Groq AI Assistant</text>
+    <text x="44" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#8B949E">Natural-language HR queries strictly respecting backend RBAC permissions</text>
+    <text x="44" y="234" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#BC8CFF">AIChatDrawer.jsx · groq-sdk · AILog.js</text>
+
+    <rect x="624" y="136" width="598" height="116" rx="12" fill="#161B22" stroke="#30363D"/>
+    <rect x="642" y="156" width="10" height="76" rx="5" fill="#F59E0B"/>
+    <text x="668" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F0F6FC">Audit Logs, Security &amp; Testing</text>
+    <text x="668" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5" fill="#8B949E">JWT + bcryptjs + Helmet + Zod validation + node --test backend suite</text>
+    <text x="668" y="234" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" fill="#FBBF24">AuditLog.js · Notification.js · Announcement.js</text>
+  </g>
+
+  <!-- Tech Footer Strip -->
+  <g transform="translate(64, 548)">
+    <rect x="0" y="0" width="1222" height="52" rx="10" fill="#161B22" stroke="#30363D"/>
+    <text x="24" y="31" font-family="'SFMono-Regular', Consolas, monospace" font-size="14" fill="#8B949E">
+      <tspan fill="#818CF8" font-weight="700">STACK:</tspan>
+      <tspan fill="#F0F6FC"> React 19 · Ant Design 6 · Tailwind CSS 4 · Node.js · Express 5 · MongoDB · Mongoose 9 · Groq SDK · PDFKit · Zod</tspan>
+    </text>
+  </g>
+
+  <rect x="1" y="1" width="1348" height="638" rx="16" fill="none" stroke="#30363D" stroke-width="2"/>
+</svg>

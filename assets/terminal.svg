@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Animated Developer Terminal for Salman Ali">
+  <defs>
+    <clipPath id="termClip">
+      <rect x="1" y="1" width="998" height="318" rx="14"/>
+    </clipPath>
+    <clipPath id="reveal1">
+      <rect x="0" y="0" width="940" height="32">
+        <animate attributeName="width" from="0" to="940" dur="0.45s" begin="0.1s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal2">
+      <rect x="0" y="0" width="940" height="32">
+        <animate attributeName="width" from="0" to="940" dur="0.5s" begin="0.55s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal3">
+      <rect x="0" y="0" width="940" height="32">
+        <animate attributeName="width" from="0" to="940" dur="0.65s" begin="1.05s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal4">
+      <rect x="0" y="0" width="940" height="32">
+        <animate attributeName="width" from="0" to="940" dur="0.55s" begin="1.7s" fill="freeze"/>
+      </rect>
+    </clipPath>
+    <clipPath id="reveal5">
+      <rect x="0" y="0" width="940" height="32">
+        <animate attributeName="width" from="0" to="940" dur="0.55s" begin="2.25s" fill="freeze"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#termClip)">
+    <rect width="1000" height="320" fill="#0D1117"/>
+    <!-- Title Bar -->
+    <rect x="0" y="0" width="1000" height="42" fill="#161B22"/>
+    <line x1="0" y1="42" x2="1000" y2="42" stroke="#30363D" stroke-width="1"/>
+    <circle cx="26" cy="21" r="6" fill="#FF5F56"/>
+    <circle cx="46" cy="21" r="6" fill="#FFBD2E"/>
+    <circle cx="66" cy="21" r="6" fill="#27C93F"/>
+    <text x="500" y="25" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="13" fill="#8B949E">salmanali162009@dev: ~/profile — zsh</text>
+
+    <!-- Terminal Body -->
+    <g transform="translate(34, 68)" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.5">
+      <!-- Line 1 -->
+      <g transform="translate(0, 0)" clip-path="url(#reveal1)">
+        <text x="0" y="16" fill="#3FB950" font-weight="700">$</text>
+        <text x="18" y="16" fill="#58A6FF" font-weight="600">whoami</text>
+        <text x="170" y="16" fill="#30363D">→</text>
+        <text x="196" y="16" fill="#F0F6FC" font-weight="600">Salman Ali</text>
+      </g>
+
+      <!-- Line 2 -->
+      <g transform="translate(0, 42)" clip-path="url(#reveal2)">
+        <text x="0" y="16" fill="#3FB950" font-weight="700">$</text>
+        <text x="18" y="16" fill="#58A6FF" font-weight="600">role</text>
+        <text x="170" y="16" fill="#30363D">→</text>
+        <text x="196" y="16" fill="#F0F6FC">Full Stack Developer</text>
+        <text x="394" y="16" fill="#8B949E">(Karachi, Pakistan)</text>
+      </g>
+
+      <!-- Line 3 -->
+      <g transform="translate(0, 84)" clip-path="url(#reveal3)">
+        <text x="0" y="16" fill="#3FB950" font-weight="700">$</text>
+        <text x="18" y="16" fill="#58A6FF" font-weight="600">primary_stack</text>
+        <text x="170" y="16" fill="#30363D">→</text>
+        <text x="196" y="16" fill="#BC8CFF">React.js</text>
+        <text x="275" y="16" fill="#30363D">|</text>
+        <text x="292" y="16" fill="#F0F6FC">Next.js</text>
+        <text x="362" y="16" fill="#30363D">|</text>
+        <text x="379" y="16" fill="#3FB950">Node.js</text>
+        <text x="450" y="16" fill="#30363D">|</text>
+        <text x="467" y="16" fill="#58A6FF">Express.js</text>
+        <text x="564" y="16" fill="#30363D">|</text>
+        <text x="581" y="16" fill="#3FB950">MongoDB</text>
+      </g>
+
+      <!-- Line 4 -->
+      <g transform="translate(0, 126)" clip-path="url(#reveal4)">
+        <text x="0" y="16" fill="#3FB950" font-weight="700">$</text>
+        <text x="18" y="16" fill="#58A6FF" font-weight="600">focus</text>
+        <text x="170" y="16" fill="#30363D">→</text>
+        <text x="196" y="16" fill="#F0F6FC">Building Modern Web Applications &amp; Practical Digital Products</text>
+      </g>
+
+      <!-- Line 5 -->
+      <g transform="translate(0, 168)" clip-path="url(#reveal5)">
+        <text x="0" y="16" fill="#3FB950" font-weight="700">$</text>
+        <text x="18" y="16" fill="#58A6FF" font-weight="600">status</text>
+        <text x="170" y="16" fill="#30363D">→</text>
+        <text x="196" y="16" fill="#3FB950" font-weight="600">Always Learning. Always Building.</text>
+      </g>
+
+      <!-- Active Prompt + Blinking Cursor -->
+      <g transform="translate(0, 212)">
+        <text x="0" y="16" fill="#3FB950" font-weight="700">$</text>
+        <text x="18" y="16" fill="#8B949E">ready --open-to-collaborate</text>
+        <rect x="262" y="3" width="9" height="16" rx="1.5" fill="#3FB950">
+          <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="998" height="318" rx="14" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Salman Ali - Full Stack Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111824"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="85%" cy="24%" r="44%">
+      <stop offset="0%" stop-color="#BC8CFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#BC8CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="72%" cy="88%" r="40%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F0F6FC"/>
+      <stop offset="55%" stop-color="#F0F6FC"/>
+      <stop offset="82%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#BC8CFF"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950">
+        <animate attributeName="stop-color" values="#3FB950;#58A6FF;#BC8CFF;#3FB950" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#58A6FF">
+        <animate attributeName="stop-color" values="#58A6FF;#BC8CFF;#3FB950;#58A6FF" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#BC8CFF">
+        <animate attributeName="stop-color" values="#BC8CFF;#3FB950;#58A6FF;#BC8CFF" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363D" opacity="0.55"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1198" height="388" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base canvas -->
+    <rect width="1200" height="390" fill="url(#bgGrad)"/>
+    <rect width="1200" height="390" fill="url(#dotGrid)"/>
+    <rect width="1200" height="390" fill="url(#glowBlue)"/>
+    <rect width="1200" height="390" fill="url(#glowPurple)"/>
+    <rect width="1200" height="390" fill="url(#glowGreen)"/>
+
+    <!-- Top Chrome Header -->
+    <rect x="0" y="0" width="1200" height="46" fill="#161B22" fill-opacity="0.92"/>
+    <line x1="0" y1="46" x2="1200" y2="46" stroke="#30363D" stroke-width="1"/>
+    <circle cx="28" cy="23" r="5.5" fill="#FF5F56"/>
+    <circle cx="48" cy="23" r="5.5" fill="#FFBD2E"/>
+    <circle cx="68" cy="23" r="5.5" fill="#27C93F"/>
+    <text x="94" y="27" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#8B949E">~/salmanali162009 — full-stack-developer</text>
+
+    <!-- Live Availability Badge -->
+    <rect x="936" y="11" width="236" height="24" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <circle cx="954" cy="23" r="4" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="954" cy="23" r="7" fill="none" stroke="#3FB950" stroke-width="1" opacity="0.5">
+      <animate attributeName="r" values="4;9;4" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0;0.6" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="968" y="27" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" fill="#F0F6FC">AVAILABLE · KARACHI, PK</text>
+
+    <!-- Left Identity Column -->
+    <g transform="translate(56, 84)">
+      <!-- Eyebrow pill -->
+      <rect x="0" y="0" width="230" height="28" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.5" fill="#58A6FF"/>
+      <text x="28" y="18.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2" fill="#58A6FF">FULL STACK DEVELOPER</text>
+
+      <!-- Name -->
+      <text x="0" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-1.2" fill="url(#nameGrad)">Salman Ali</text>
+
+      <!-- Core role line -->
+      <text x="2" y="128" font-family="'SFMono-Regular', Consolas, monospace" font-size="16" font-weight="600" fill="#8B949E">
+        <tspan fill="#58A6FF">React.js</tspan>
+        <tspan fill="#30363D">  ·  </tspan>
+        <tspan fill="#F0F6FC">Next.js</tspan>
+        <tspan fill="#30363D">  ·  </tspan>
+        <tspan fill="#58A6FF">TypeScript</tspan>
+        <tspan fill="#30363D">  ·  </tspan>
+        <tspan fill="#3FB950">Node.js</tspan>
+        <tspan fill="#30363D">  ·  </tspan>
+        <tspan fill="#BC8CFF">MongoDB</tspan>
+      </text>
+
+      <!-- Tagline -->
+      <text x="2" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" fill="#8B949E">Building modern, responsive, scalable web applications and practical digital products.</text>
+
+      <!-- Accent Stack Chips -->
+      <g transform="translate(0, 198)">
+        <rect x="0" y="0" width="176" height="34" rx="8" fill="#161B22" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="16" cy="17" r="4" fill="#58A6FF"/>
+        <text x="29" y="21.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600" fill="#F0F6FC">Frontend &amp; UI Systems</text>
+
+        <rect x="190" y="0" width="178" height="34" rx="8" fill="#161B22" stroke="#3FB950" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="206" cy="17" r="4" fill="#3FB950"/>
+        <text x="219" y="21.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600" fill="#F0F6FC">REST APIs &amp; Auth</text>
+
+        <rect x="382" y="0" width="176" height="34" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-opacity="0.45" stroke-width="1"/>
+        <circle cx="398" cy="17" r="4" fill="#BC8CFF"/>
+        <text x="411" y="21.5" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" font-weight="600" fill="#F0F6FC">MERN &amp; Cloud Apps</text>
+      </g>
+    </g>
+
+    <!-- Right Full-Stack Architecture Illustration -->
+    <g transform="translate(730, 74)">
+      <!-- Outer Blueprint Frame -->
+      <rect x="0" y="0" width="424" height="278" rx="12" fill="#161B22" fill-opacity="0.86" stroke="#30363D" stroke-width="1"/>
+      <text x="18" y="25" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1" fill="#8B949E">ARCHITECTURE // FULL-STACK FLOW</text>
+      <line x1="0" y1="38" x2="424" y2="38" stroke="#30363D" stroke-width="1"/>
+
+      <!-- Connection Paths -->
+      <path id="pipeClientApi" d="M 184 96 C 212 96, 212 96, 240 96" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.65"/>
+      <path id="pipeApiDb" d="M 326 142 C 326 168, 250 162, 212 184" fill="none" stroke="#BC8CFF" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.65"/>
+      <path id="pipeClientDb" d="M 98 142 C 98 168, 174 162, 212 184" fill="none" stroke="#3FB950" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.5"/>
+
+      <!-- Animated Signal Pulses -->
+      <circle r="3.5" fill="#58A6FF">
+        <animateMotion dur="2.2s" repeatCount="indefinite">
+          <mpath href="#pipeClientApi"/>
+        </animateMotion>
+      </circle>
+      <circle r="3.5" fill="#BC8CFF">
+        <animateMotion dur="2.6s" repeatCount="indefinite" begin="0.6s">
+          <mpath href="#pipeApiDb"/>
+        </animateMotion>
+      </circle>
+      <circle r="3" fill="#3FB950">
+        <animateMotion dur="3s" repeatCount="indefinite" begin="1.1s">
+          <mpath href="#pipeClientDb"/>
+        </animateMotion>
+      </circle>
+
+      <!-- Node 1: Frontend Client -->
+      <rect x="20" y="56" width="164" height="86" rx="10" fill="#0D1117" stroke="#58A6FF" stroke-opacity="0.6" stroke-width="1.2"/>
+      <rect x="20" y="56" width="164" height="22" rx="10" fill="#58A6FF" fill-opacity="0.14"/>
+      <text x="32" y="71" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#58A6FF">CLIENT LAYER</text>
+      <text x="32" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">React · Next.js</text>
+      <text x="32" y="116" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#8B949E">Tailwind · AntD · MUI</text>
+      <text x="32" y="132" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8B949E">Redux · TypeScript</text>
+
+      <!-- Node 2: Backend API -->
+      <rect x="240" y="56" width="164" height="86" rx="10" fill="#0D1117" stroke="#BC8CFF" stroke-opacity="0.6" stroke-width="1.2"/>
+      <rect x="240" y="56" width="164" height="22" rx="10" fill="#BC8CFF" fill-opacity="0.14"/>
+      <text x="252" y="71" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#BC8CFF">API &amp; SECURITY</text>
+      <text x="252" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">Node · Express.js</text>
+      <text x="252" y="116" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#8B949E">REST · JWT · Zod/Joi</text>
+      <text x="252" y="132" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" fill="#8B949E">Helmet · Rate Limit</text>
+
+      <!-- Node 3: Data & Cloud -->
+      <rect x="86" y="182" width="252" height="76" rx="10" fill="#0D1117" stroke="#3FB950" stroke-opacity="0.6" stroke-width="1.2"/>
+      <rect x="86" y="182" width="252" height="22" rx="10" fill="#3FB950" fill-opacity="0.14"/>
+      <text x="100" y="197" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="700" fill="#3FB950">DATABASE &amp; CLOUD SERVICES</text>
+      <text x="100" y="222" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F0F6FC">MongoDB · Firebase · Firestore</text>
+      <text x="100" y="242" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#8B949E">Cloudinary · Vercel · Netlify · Render</text>
+    </g>
+
+    <!-- Bottom animated gradient edge -->
+    <rect x="0" y="386" width="1200" height="4" fill="url(#accentBar)"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="388" rx="16" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>

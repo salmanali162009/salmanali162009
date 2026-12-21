@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Salman Ali Developer Profile Footer">
+  <defs>
+    <linearGradient id="fLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#BC8CFF" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#3FB950" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="108" rx="14" fill="url(#fBg)" stroke="#30363D" stroke-width="1.2"/>
+  <rect x="60" y="18" width="1080" height="2" rx="1" fill="url(#fLine)"/>
+  <text x="600" y="54" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#F0F6FC">Salman Ali  ·  Full Stack Developer</text>
+  <text x="600" y="80" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="12.5" fill="#8B949E">Always Learning · Always Building · Crafted with clean code &amp; open standards</text>
+</svg>
