@@ -6,13 +6,13 @@
     <g transform="translate(28, 58)">
       <rect x="0" y="0" width="272" height="110" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
       <text x="18" y="28" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8B949E">ACTIVE DAY RATIO</text>
-      <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">19.4%</text>
-      <text x="18" y="92" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#3FB950">71 of 366 days</text>
+      <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">19.6%</text>
+      <text x="18" y="92" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#3FB950">72 of 367 days</text>
     </g>
     <g transform="translate(316, 58)">
       <rect x="0" y="0" width="272" height="110" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
       <text x="18" y="28" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8B949E">AVG / ACTIVE DAY</text>
-      <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">2.79</text>
+      <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">2.78</text>
       <text x="18" y="92" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#58A6FF">Contributions per coding day</text>
     </g>
     <g transform="translate(604, 58)">
@@ -24,8 +24,8 @@
     <g transform="translate(892, 58)">
       <rect x="0" y="0" width="272" height="110" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
       <text x="18" y="28" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8B949E">INTENSITY SPREAD</text>
-      <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">L1:54 L2:12</text>
+      <text x="18" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="23" font-weight="800" fill="#F0F6FC">L1:55 L2:12</text>
       <text x="18" y="92" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" fill="#3FB950">High days L3:2 · L4:3</text>
     </g>
-  <text x="28" y="194" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#8B949E">Verified from GitHub contribution data · Updated 2026-12-21 10:06 UTC · Time-tracking hours omitted (no WakaTime API connected)</text>
+  <text x="28" y="194" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#8B949E">Verified from GitHub contribution data · Updated 2026-12-22 07:27 UTC · Time-tracking hours omitted (no WakaTime API connected)</text>
 </svg>
